@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="The portfolio of Hemedi Abedi, Cloud Computing student.">
+  <title>Hemedi Abedi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+  <div class="topline"><strong>return "Hello from PaaS Practical Session!"</strong></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Hemedi Abedi home">HA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#profile">Profile</a>
+      <a href="#details">Details</a>
+    </nav>
+    <span class="header-note">STUDENT PORTFOLIO <span class="status-dot"></span></span>
+  </header>
+
+  <main id="home">
+    <section class="hero" id="profile" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark"></span> CLOUD COMPUTING · STUDENT</p>
+        <h1 id="name">Hemedi<br><span>Abedi.</span></h1>
+        <p class="intro">Learning how the cloud connects ideas to the real world. This is my space on the web.</p>
+
+        <div class="identity" id="details">
+          <div class="identity-item">
+            <span class="label">REGISTRATION NUMBER</span>
+            <span class="value mono">24/BIT/022</span>
+          </div>
+          <div class="identity-item">
+            <span class="label">COURSE</span>
+            <span class="value">Cloud Computing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img src="{{ url_for('portrait') }}" alt="Portrait of Hemedi Abedi">
+          <span class="image-index mono">PROFILE / 001</span>
+        </div>
+        <span class="portrait-accent" aria-hidden="true"></span>
+        <span class="portrait-caption mono">A LITTLE ABOUT ME <span>↘</span></span>
+      </div>
+
+      <div class="hero-index mono" aria-hidden="true">01 — 01</div>
+    </section>
+
+    <section class="time-strip" aria-label="Current date and time">
+      <div class="time-heading">
+        <span class="live-indicator"></span>
+        <span class="label">LOCAL TIME</span>
+      </div>
+      <time class="clock mono" id="clock" aria-live="off">--:--:--</time>
+      <time class="date mono" id="date">Loading date...</time>
+      <span class="timezone mono" id="timezone">YOUR TIME ZONE</span>
+    </section>
+  </main>
+
+  <footer>
+    <span>HEMEDI ABEDI <span class="footer-dot">/</span> 24/BIT/022</span>
+    <span>BUILT FOR THE CLOUD <span class="footer-dot">✳</span></span>
+  </footer>
+</body>
+</html>
